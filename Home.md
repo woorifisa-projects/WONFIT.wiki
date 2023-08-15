@@ -1,4 +1,7 @@
-<img width="275" alt="fityouraccount" src="https://github.com/woorifisa-projects/WONFIT/assets/131655841/59800f8c-226a-425e-b6a7-8b57d7cef9fc">
+<br>
+<img width="400" alt="fityouraccount" src="https://github.com/woorifisa-projects/WONFIT/assets/131655841/59800f8c-226a-425e-b6a7-8b57d7cef9fc">
+
+<br>
 
 # Welcome to WONFIT wiki!
 

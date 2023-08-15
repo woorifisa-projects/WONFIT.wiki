@@ -1,7 +1,6 @@
-<img width="275" alt="로고" src="https://github.com/woorifisa-projects/WONFIT/assets/125553827/5f87491b-78cc-4402-8e80-4c036b8e321d">
+<img width="275" alt="fityouraccount" src="https://github.com/woorifisa-projects/WONFIT/assets/131655841/59800f8c-226a-425e-b6a7-8b57d7cef9fc">
 
-
-# Welcome to the WONFIT wiki!
+# Welcome to WONFIT wiki!
 
 ### 👨‍👨‍👧‍👧 팀원 소개
 |[조윤나](https://github.com/younnacho)|[윤영인](https://github.com/purple11-11)|[정주영](https://github.com/suwonhansibak)|[유재원](https://github.com/Jaewonnnn)|

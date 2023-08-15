@@ -1,5 +1,3 @@
-<br>
-
 # Welcome to WONFIT wiki!
 
 <br>

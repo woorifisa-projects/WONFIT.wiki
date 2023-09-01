@@ -18,5 +18,7 @@
 - [23.08.26](https://github.com/woorifisa-projects/WONFIT/wiki/23.08.26)
 - [23.08.28](https://github.com/woorifisa-projects/WONFIT/wiki/23.08.28)
 - [23.08.29](https://github.com/woorifisa-projects/WONFIT/wiki/23.08.29)
+- [23.08.30](https://github.com/woorifisa-projects/WONFIT/wiki/23.08.30)
+- [23.08.31](https://github.com/woorifisa-projects/WONFIT/wiki/23.08.31)
 
 

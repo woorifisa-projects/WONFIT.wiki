@@ -26,3 +26,4 @@
 - [23.09.05](https://github.com/woorifisa-projects/WONFIT/wiki/23.09.05)
 - [23.09.06](https://github.com/woorifisa-projects/WONFIT/wiki/23.09.06)
 - [23.09.07](https://github.com/woorifisa-projects/WONFIT/wiki/23.09.07)
+- [23.09.08](https://github.com/woorifisa-projects/WONFIT/wiki/23.09.08)

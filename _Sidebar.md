@@ -8,24 +8,39 @@
 - [기술 스택 및 협업 툴]()
 
 ## 📣 Daily Scrum
-- [23.08.02](https://github.com/woorifisa-projects/WONFIT/wiki/23.08.02-(%EC%B2%AB-%ED%9A%8C%EC%9D%98))
-- [23.08.03](https://github.com/woorifisa-projects/WONFIT/wiki/23.08.03)
-- [23.08.21](https://github.com/woorifisa-projects/WONFIT/wiki/23.08.21)
-- [23.08.22](https://github.com/woorifisa-projects/WONFIT/wiki/23.08.22)
-- [23.08.23](https://github.com/woorifisa-projects/WONFIT/wiki/23.08.23)
-- [23.08.24](https://github.com/woorifisa-projects/WONFIT/wiki/23.08.24)
-- [23.08.25](https://github.com/woorifisa-projects/WONFIT/wiki/23.08.25)
-- [23.08.26](https://github.com/woorifisa-projects/WONFIT/wiki/23.08.26)
-- [23.08.28](https://github.com/woorifisa-projects/WONFIT/wiki/23.08.28)
-- [23.08.29](https://github.com/woorifisa-projects/WONFIT/wiki/23.08.29)
-- [23.08.30](https://github.com/woorifisa-projects/WONFIT/wiki/23.08.30)
-- [23.08.31](https://github.com/woorifisa-projects/WONFIT/wiki/23.08.31)
-- [23.09.01](https://github.com/woorifisa-projects/WONFIT/wiki/23.09.01)
-- [23.09.02](https://github.com/woorifisa-projects/WONFIT/wiki/23.09.02)
-- [23.09.04](https://github.com/woorifisa-projects/WONFIT/wiki/23.09.04)
-- [23.09.05](https://github.com/woorifisa-projects/WONFIT/wiki/23.09.05)
-- [23.09.06](https://github.com/woorifisa-projects/WONFIT/wiki/23.09.06)
-- [23.09.07](https://github.com/woorifisa-projects/WONFIT/wiki/23.09.07)
-- [23.09.08](https://github.com/woorifisa-projects/WONFIT/wiki/23.09.08)
-- [23.09.09](https://github.com/woorifisa-projects/WONFIT/wiki/23.09.09)
-- [23.09.11]()
+1주차(23.08.02 ~ 23.08.06)
+- [23.08.02(수)](https://github.com/woorifisa-projects/WONFIT/wiki/23.08.02-(%EC%B2%AB-%ED%9A%8C%EC%9D%98))
+- [23.08.03(목)](https://github.com/woorifisa-projects/WONFIT/wiki/23.08.03) <br>
+
+2주차(23.08.07 ~ 23.08.13)
+- <br>
+3주차(23.08.14 ~ 23.08.20)
+- <br>
+4주차(23.08.21 ~ 23.08.27)
+- [23.08.21(월)](https://github.com/woorifisa-projects/WONFIT/wiki/23.08.21)
+- [23.08.22(화)](https://github.com/woorifisa-projects/WONFIT/wiki/23.08.22)
+- [23.08.23(수)](https://github.com/woorifisa-projects/WONFIT/wiki/23.08.23)
+- [23.08.24(목)](https://github.com/woorifisa-projects/WONFIT/wiki/23.08.24)
+- [23.08.25(금)](https://github.com/woorifisa-projects/WONFIT/wiki/23.08.25)
+
+- [23.08.26(토)](https://github.com/woorifisa-projects/WONFIT/wiki/23.08.26)
+
+5주차(23.08.28 ~ 23.09.03)
+- [23.08.28(월)](https://github.com/woorifisa-projects/WONFIT/wiki/23.08.28)
+- [23.08.29(화)](https://github.com/woorifisa-projects/WONFIT/wiki/23.08.29)
+- [23.08.30(수)](https://github.com/woorifisa-projects/WONFIT/wiki/23.08.30)
+- [23.08.31(목)](https://github.com/woorifisa-projects/WONFIT/wiki/23.08.31)
+- [23.09.01(금)](https://github.com/woorifisa-projects/WONFIT/wiki/23.09.01)
+- [23.09.02(토)](https://github.com/woorifisa-projects/WONFIT/wiki/23.09.02)
+
+6주차(23.09.04 ~ 23.09.10)
+- [23.09.04(월)](https://github.com/woorifisa-projects/WONFIT/wiki/23.09.04)
+- [23.09.05(화)](https://github.com/woorifisa-projects/WONFIT/wiki/23.09.05)
+- [23.09.06(수)](https://github.com/woorifisa-projects/WONFIT/wiki/23.09.06)
+- [23.09.07(목)](https://github.com/woorifisa-projects/WONFIT/wiki/23.09.07)
+- [23.09.08(금)](https://github.com/woorifisa-projects/WONFIT/wiki/23.09.08)
+
+- [23.09.09(토)](https://github.com/woorifisa-projects/WONFIT/wiki/23.09.09)
+
+7주차(23.09.11 ~ 23.09.17)
+- [23.09.11(월)](https://github.com/woorifisa-projects/WONFIT/wiki/23.09.11(%EC%9B%94))

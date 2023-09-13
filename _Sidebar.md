@@ -9,7 +9,7 @@
 
 ## 📣 Daily Scrum
 <details>
-<summary>1주차(23.08.02 ~ 23.08.06)</summary>
+<summary>1주차(08.02 ~ 08.06)</summary>
 <div markdown="1">
 
 - [23.08.02(수)](https://github.com/woorifisa-projects/WONFIT/wiki/23.08.02-(%EC%B2%AB-%ED%9A%8C%EC%9D%98))
@@ -19,7 +19,7 @@
 
 
 <details>
-<summary>2주차(23.08.07 ~ 23.08.13)</summary>
+<summary>2주차(08.07 ~ 08.13)</summary>
 <div markdown="1">
 
 - <br>
@@ -27,7 +27,7 @@
 </details>
 
 <details>
-<summary>3주차(23.08.14 ~ 23.08.20)</summary>
+<summary>3주차(08.14 ~ 08.20)</summary>
 <div markdown="1">
 
 - <br>
@@ -35,7 +35,7 @@
 </details>
 
 <details>
-<summary>4주차(23.08.21 ~ 23.08.27)</summary>
+<summary>4주차(08.21 ~ 08.27)</summary>
 <div markdown="1">
 
 - [23.08.21(월)](https://github.com/woorifisa-projects/WONFIT/wiki/23.08.21)
@@ -49,7 +49,7 @@
 
 
 <details>
-<summary>5주차(23.08.28 ~ 23.09.03)</summary>
+<summary>5주차(08.28 ~ 09.03)</summary>
 <div markdown="1">
 
 - [23.08.28(월)](https://github.com/woorifisa-projects/WONFIT/wiki/23.08.28)
@@ -62,7 +62,7 @@
 </details>
 
 <details>
-<summary> 6주차(23.09.04 ~ 23.09.10)</summary>
+<summary> 6주차(09.04 ~ 09.10)</summary>
 <div markdown="1">
 
 - [23.09.04(월)](https://github.com/woorifisa-projects/WONFIT/wiki/23.09.04)
@@ -76,7 +76,7 @@
 
 
 <details>
-<summary> 7주차(23.09.11 ~ 23.09.17)</summary>
+<summary> 7주차(09.11 ~ 09.17)</summary>
 <div markdown="1">
 
 - [23.09.11(월)](https://github.com/woorifisa-projects/WONFIT/wiki/23.09.11(%EC%9B%94))

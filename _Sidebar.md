@@ -45,6 +45,6 @@
 > 7주차(23.09.11 ~ 23.09.17)
 - [23.09.11(월)](https://github.com/woorifisa-projects/WONFIT/wiki/23.09.11(%EC%9B%94))
 - [23.09.12(화)](https://github.com/woorifisa-projects/WONFIT/wiki/23.09.12(%ED%99%94))
-- [23.09.13(수)]()
+- [23.09.13(수)](https://github.com/woorifisa-projects/WONFIT/wiki/23.09.13(%EC%88%98))
 - [23.09.14(목)]()
 - [23.09.15(금)]()

@@ -5,7 +5,17 @@
 ## 📝 Docs
 - [팀 문화]()
 - [커밋 컨벤션](https://github.com/woorifisa-projects/WONFIT/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
-- [기술 스택 및 협업 툴]()
+
+<details>
+<summary>기술 스택 & 협업 툴</summary>
+<div markdown="1">
+
+- [기술 스택 & 협업 툴]()
+- [Figma(UI 가이드라인)](https://www.figma.com/file/mxYvxMKJj5mkSE7mdP9aKz/JBS-team-library?type=design&node-id=0-1&mode=design&t=s6cOriUpU3SBJ1cs-0)
+- [Miro(문서 작업)](https://miro.com/app/board/uXjVMxZpf3U=/?share_link_id=764069948312)
+
+</div>
+</details>
 
 ## 📣 Daily Scrum
 <details>
